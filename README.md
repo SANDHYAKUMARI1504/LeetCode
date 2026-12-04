@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [3152-special-array-ii](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/3152-special-array-ii) |
 | [3477-fruits-into-baskets-ii](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/3477-fruits-into-baskets-ii) |
@@ -394,4 +395,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
