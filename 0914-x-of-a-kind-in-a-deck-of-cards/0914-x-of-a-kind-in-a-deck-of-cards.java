@@ -1,29 +1,28 @@
 
+import java.util.*;
+
 class Solution {
     public boolean hasGroupsSizeX(int[] deck) {
-        int[] freq = new int[10000];
+
+        HashMap<Integer, Integer> map = new HashMap<>();
 
         for (int num : deck) {
-            freq[num]++;
+            map.put(num, map.getOrDefault(num, 0) + 1);
         }
 
         int gcd = 0;
 
-        for (int count : freq) {
-            if (count > 0) {
-                gcd = findGCD(gcd, count);
-            }
+        for (int count : map.values()) {
+            gcd = findGCD(gcd, count);
         }
 
         return gcd >= 2;
     }
 
-    private int findGCD(int a, int b) {
-        while (b != 0) {
-            int temp = b;
-            b = a % b;
-            a = temp;
-        }
-        return a;
+    public int findGCD(int a, int b) {
+        if (b == 0)
+            return a;
+
+        return findGCD(b, a % b);
     }
 }
