@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1025-divisor-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1025-divisor-game) |
 | [1266-minimum-time-visiting-all-points](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1025-divisor-game) |
 | [2568-minimum-impossible-or](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/2568-minimum-impossible-or) |
 ## Design
 |  |
@@ -369,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1025-divisor-game) |
 | [1686-stone-game-vi](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1686-stone-game-vi) |
 ## Zero-Sum Game
 |  |
@@ -402,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1025-divisor-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1025-divisor-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -457,4 +461,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0812-largest-triangle-area) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
