@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0455-assign-cookies) |
 | [0525-contiguous-array](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0525-contiguous-array) |
+| [0561-array-partition](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0561-array-partition) |
 | [0724-find-pivot-index](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0724-find-pivot-index) |
 | [0769-max-chunks-to-make-sorted](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0812-largest-triangle-area](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0812-largest-triangle-area) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0409-longest-palindrome](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0561-array-partition) |
 | [0769-max-chunks-to-make-sorted](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1686-stone-game-vi](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1686-stone-game-vi) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0561-array-partition) |
 | [0769-max-chunks-to-make-sorted](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1051-height-checker) |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0383-ransom-note](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [0561-array-partition](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0561-array-partition) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1051-height-checker](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1122-relative-sort-array) |
