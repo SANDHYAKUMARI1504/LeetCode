@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0202-happy-number) |
+| [0292-nim-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0292-nim-game) |
 | [0812-largest-triangle-area](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1025-divisor-game) |
 | [2568-minimum-impossible-or](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/2568-minimum-impossible-or) |
 ## Design
@@ -371,10 +373,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0292-nim-game) |
 | [1686-stone-game-vi](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1686-stone-game-vi) |
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1025-divisor-game) |
 | [1686-stone-game-vi](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1686-stone-game-vi) |
 ## Zero-Sum Game
@@ -468,5 +472,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Impartial Game
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/1025-divisor-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/SANDHYAKUMARI1504/LeetCode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
